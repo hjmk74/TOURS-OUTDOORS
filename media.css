@@ -1,0 +1,244 @@
+@media (max-width: 1000px) {
+  body {
+    padding: 0;
+    background-color: rgb(238, 238, 238);
+  }
+  .header {
+    clip-path: polygon(0 0, 100% 0%, 100% 90%, 0 100%);
+  }
+  .h1logo-main {
+    text-transform: uppercase;
+    letter-spacing: 10px;
+    font-size: 120px;
+  }
+  .h1logo-sub {
+    text-transform: uppercase;
+    letter-spacing: 7px;
+    font-size: 40px;
+  }
+  .imglogo {
+    top: 60px;
+    left: 60px;
+  }
+  .logo {
+    height: 80px;
+  }
+  .btn-white {
+    padding: 20px 40px;
+    font-size: 40px;
+    margin-top: 100px;
+  }
+  .FirstSection {
+    margin-top: -20rem;
+    height: 115rem;
+  }
+  .firstHeader {
+    padding-top: 4rem;
+    font-size: 60px;
+  }
+  .row {
+    display: block;
+  }
+  .firstp1 {
+    font-size: 35px;
+    margin-bottom: 1.5rem;
+    margin-left: -7rem;
+    margin-right: -7rem;
+  }
+  .secoundp1 {
+    font-size: 40px;
+    display: block;
+    line-height: 3rem;
+    margin-left: -5.5rem;
+    margin-right: -10rem;
+  }
+  .learnMore {
+    font-size: 40px;
+    margin-left: -5.5rem;
+    margin-bottom: 3rem;
+  }
+  .p1 {
+    margin-top: 5rem;
+    margin-left: -5.5rem;
+  }
+  .p2 {
+    margin-top: -13rem;
+    margin-left: 30rem;
+  }
+  .p3 {
+    margin-top: -13rem;
+    margin-left: 13rem;
+    transform: scale(1.2);
+  }
+  .SecoundSection {
+    margin-top: 1rem;
+    height: 2700px;
+    clip-path: polygon(0 9%, 100% 0, 100% 95%, 0 100%);
+  }
+  .row4 {
+    display: flex;
+    flex-direction: column;
+    padding-top: 25rem;
+    align-items: center;
+  }
+  .hSecound {
+    height: 30rem;
+    width: 45rem;
+  }
+  .phLogo {
+    height: 25%;
+    width: 30%;
+  }
+  .hsecoudSection {
+    font-size: 35px;
+    margin-bottom: 1rem;
+  }
+  .pSecoundSection {
+    font-size: 40px;
+  }
+  .thiedSection {
+    height: 370rem;
+  }
+  .row3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 150px;
+  }
+  .card {
+    height: 98rem;
+    width: 50rem;
+  }
+  .picText {
+    top: 30rem;
+    left: 10px;
+    font-size: 50px;
+  }
+  .row3 ul {
+    font-size: 50px;
+  }
+  .row3 ul:first-child {
+    padding-top: 30px;
+  }
+  .row3 ul:last-child {
+    padding-bottom: 60px;
+  }
+  .cardcut {
+    height: 30%;
+  }
+  .cardcut p {
+    padding-top: 10rem;
+    font-size: 70px;
+  }
+  .btn-green {
+    padding: 15px 35px;
+    position: absolute;
+    margin-top: 10px;
+    margin-left: 36%;
+    font-size: 30px;
+  }
+  .FourthSection {
+    height: 190rem;
+  }
+  .story {
+    transform: skewX(0);
+    margin: 0 5rem 0 5rem;
+    padding: 2rem;
+  }
+  .storyText {
+    padding: 0 2rem 0 5rem;
+    transform: skewX(0);
+    font-size: 40px;
+    color: rgba(0, 0, 0, 0.782);
+  }
+  .cricleFig {
+    transform: translateX(-0.8rem) skewX(0);
+    height: 20rem;
+    width: 20rem;
+  }
+  .readAllStorys {
+    top: 7%;
+    left: 30%;
+    font-size: 50px;
+  }
+  .FifthSection {
+    height: 90rem;
+    padding: 5rem 2rem;
+  }
+  .book {
+    background-image: linear-gradient(
+        105deg,
+        rgba(255, 255, 255, 0.927),
+        rgba(255, 255, 255, 0.927)
+      ),
+      url(nat-10.jpg);
+    padding: 5rem 0 5rem 5rem;
+  }
+  .form {
+    width: 80%;
+  }
+  .Input {
+    padding: 0 0 3rem 3rem;
+  }
+  .inputGroup {
+    padding: 1.5rem;
+    font-size: 35px;
+  }
+  .lableGroup {
+    font-size: 35px;
+  }
+  .radiobtn {
+    width: 100%;
+    display: block;
+    font-size: 45px;
+    padding: 1rem;
+  }
+  .radioSpan {
+    border: 10px solid #28b485;
+    width: 3rem;
+    height: 3rem;
+    top: 1.2rem;
+    left: -2.7rem;
+  }
+  .btn-Green {
+    padding: 25px 70px;
+    font-size: 35px;
+  }
+  .footer {
+    height: 55vh;
+  }
+  .row2 {
+    display: inline-block;
+    padding: 25rem 7rem 0 0;
+  }
+
+  .footerLogo {
+    top: 12%;
+    left: 35%;
+  }
+  .imgfooterLogo {
+    height: 12rem;
+    width: 15rem;
+  }
+  .navfooter {
+    padding-bottom: 6rem;
+  }
+  .footerLink {
+    margin-right: -1rem;
+    margin-left: 3rem;
+    font-size: 30px;
+  }
+  .navfooter li:nth-child(4) {
+    padding-left: 5rem;
+  }
+
+  .FooterList {
+    margin-right: -4rem;
+  }
+  .footerItem {
+    margin-left: 7rem;
+  }
+  .infFooter {
+    font-size: 33px;
+  }
+}
