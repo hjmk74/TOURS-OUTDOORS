@@ -4,6 +4,10 @@ A responsive outdoor-travel landing page concept that helps visitors explore sam
 
 The project is built with **HTML, CSS, and vanilla JavaScript**. It is a frontend portfolio project; it does not require a backend or package installation.
 
+## Live Demo
+
+**[View the live website on GitHub Pages](https://hjmk74.github.io/TOURS-OUTDOORS/)**
+
 ## Preview
 
 The page includes a cinematic hero section, an introduction to the experience, tour cards, traveller stories, and a booking enquiry form.
