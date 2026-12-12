@@ -1,244 +1,66 @@
-@media (max-width: 1000px) {
-  body {
-    padding: 0;
-    background-color: rgb(238, 238, 238);
-  }
-  .header {
-    clip-path: polygon(0 0, 100% 0%, 100% 90%, 0 100%);
-  }
-  .h1logo-main {
-    text-transform: uppercase;
-    letter-spacing: 10px;
-    font-size: 120px;
-  }
-  .h1logo-sub {
-    text-transform: uppercase;
-    letter-spacing: 7px;
-    font-size: 40px;
-  }
-  .imglogo {
-    top: 60px;
-    left: 60px;
-  }
-  .logo {
-    height: 80px;
-  }
-  .btn-white {
-    padding: 20px 40px;
-    font-size: 40px;
-    margin-top: 100px;
-  }
-  .FirstSection {
-    margin-top: -20rem;
-    height: 115rem;
-  }
-  .firstHeader {
-    padding-top: 4rem;
-    font-size: 60px;
-  }
-  .row {
-    display: block;
-  }
-  .firstp1 {
-    font-size: 35px;
-    margin-bottom: 1.5rem;
-    margin-left: -7rem;
-    margin-right: -7rem;
-  }
-  .secoundp1 {
-    font-size: 40px;
-    display: block;
-    line-height: 3rem;
-    margin-left: -5.5rem;
-    margin-right: -10rem;
-  }
-  .learnMore {
-    font-size: 40px;
-    margin-left: -5.5rem;
-    margin-bottom: 3rem;
-  }
-  .p1 {
-    margin-top: 5rem;
-    margin-left: -5.5rem;
-  }
-  .p2 {
-    margin-top: -13rem;
-    margin-left: 30rem;
-  }
-  .p3 {
-    margin-top: -13rem;
-    margin-left: 13rem;
-    transform: scale(1.2);
-  }
-  .SecoundSection {
-    margin-top: 1rem;
-    height: 2700px;
-    clip-path: polygon(0 9%, 100% 0, 100% 95%, 0 100%);
-  }
-  .row4 {
-    display: flex;
-    flex-direction: column;
-    padding-top: 25rem;
-    align-items: center;
-  }
-  .hSecound {
-    height: 30rem;
-    width: 45rem;
-  }
-  .phLogo {
-    height: 25%;
-    width: 30%;
-  }
-  .hsecoudSection {
-    font-size: 35px;
-    margin-bottom: 1rem;
-  }
-  .pSecoundSection {
-    font-size: 40px;
-  }
-  .thiedSection {
-    height: 370rem;
-  }
-  .row3 {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 150px;
-  }
-  .card {
-    height: 98rem;
-    width: 50rem;
-  }
-  .picText {
-    top: 30rem;
-    left: 10px;
-    font-size: 50px;
-  }
-  .row3 ul {
-    font-size: 50px;
-  }
-  .row3 ul:first-child {
-    padding-top: 30px;
-  }
-  .row3 ul:last-child {
-    padding-bottom: 60px;
-  }
-  .cardcut {
-    height: 30%;
-  }
-  .cardcut p {
-    padding-top: 10rem;
-    font-size: 70px;
-  }
-  .btn-green {
-    padding: 15px 35px;
-    position: absolute;
-    margin-top: 10px;
-    margin-left: 36%;
-    font-size: 30px;
-  }
-  .FourthSection {
-    height: 190rem;
-  }
-  .story {
-    transform: skewX(0);
-    margin: 0 5rem 0 5rem;
-    padding: 2rem;
-  }
-  .storyText {
-    padding: 0 2rem 0 5rem;
-    transform: skewX(0);
-    font-size: 40px;
-    color: rgba(0, 0, 0, 0.782);
-  }
-  .cricleFig {
-    transform: translateX(-0.8rem) skewX(0);
-    height: 20rem;
-    width: 20rem;
-  }
-  .readAllStorys {
-    top: 7%;
-    left: 30%;
-    font-size: 50px;
-  }
-  .FifthSection {
-    height: 90rem;
-    padding: 5rem 2rem;
-  }
-  .book {
-    background-image: linear-gradient(
-        105deg,
-        rgba(255, 255, 255, 0.927),
-        rgba(255, 255, 255, 0.927)
-      ),
-      url(nat-10.jpg);
-    padding: 5rem 0 5rem 5rem;
-  }
-  .form {
-    width: 80%;
-  }
-  .Input {
-    padding: 0 0 3rem 3rem;
-  }
-  .inputGroup {
-    padding: 1.5rem;
-    font-size: 35px;
-  }
-  .lableGroup {
-    font-size: 35px;
-  }
-  .radiobtn {
-    width: 100%;
-    display: block;
-    font-size: 45px;
-    padding: 1rem;
-  }
-  .radioSpan {
-    border: 10px solid #28b485;
-    width: 3rem;
-    height: 3rem;
-    top: 1.2rem;
-    left: -2.7rem;
-  }
-  .btn-Green {
-    padding: 25px 70px;
-    font-size: 35px;
-  }
-  .footer {
-    height: 55vh;
-  }
-  .row2 {
-    display: inline-block;
-    padding: 25rem 7rem 0 0;
-  }
-
-  .footerLogo {
-    top: 12%;
-    left: 35%;
-  }
-  .imgfooterLogo {
-    height: 12rem;
-    width: 15rem;
-  }
-  .navfooter {
-    padding-bottom: 6rem;
-  }
-  .footerLink {
-    margin-right: -1rem;
-    margin-left: 3rem;
-    font-size: 30px;
-  }
-  .navfooter li:nth-child(4) {
-    padding-left: 5rem;
-  }
-
-  .FooterList {
-    margin-right: -4rem;
-  }
-  .footerItem {
-    margin-left: 7rem;
-  }
-  .infFooter {
-    font-size: 33px;
-  }
+@media (max-width: 900px) {
+  .site-header { min-height: 720px; padding-inline: 7vw; background-position: 58% center; }
+  .brand { left: 7vw; }
+  .site-nav { right: 7vw; gap: 1.1rem; }
+  .about-grid { gap: 2.5rem; }
+  .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+  .tour-grid { gap: 1rem; }
+  .tour-content { padding: 1.1rem; }
+  .tour-footer { align-items: flex-start; flex-direction: column; }
+  .booking-copy, .booking-form { padding: 2rem; }
+}
+@media (max-width: 680px) {
+  html { scroll-padding-top: 1rem; }
+  .site-header { min-height: 680px; padding: 8rem 7vw 6rem; background-position: 62% center; }
+  .brand { top: 1.5rem; }
+  .brand img { width: 112px; }
+  .menu-toggle { position: absolute; z-index: 6; top: 1.35rem; right: 7vw; display: flex; width: 46px; height: 46px; flex-direction: column; justify-content: center; gap: 6px; padding: 10px; border: 1px solid rgba(255,255,255,.55); border-radius: 50%; background: rgba(20,55,44,.35); cursor: pointer; }
+  .menu-toggle span { display: block; width: 100%; height: 2px; border-radius: 2px; background: #fff; transition: transform .2s ease, opacity .2s ease; }
+  .menu-toggle[aria-expanded=true] span:first-child { transform: translateY(8px) rotate(45deg); }
+  .menu-toggle[aria-expanded=true] span:nth-child(2) { opacity: 0; }
+  .menu-toggle[aria-expanded=true] span:last-child { transform: translateY(-8px) rotate(-45deg); }
+  .site-nav { position: fixed; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.7rem; background: rgba(16,46,39,.98); opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .2s ease, transform .2s ease, visibility .2s ease; }
+  .site-nav.is-open { opacity: 1; visibility: visible; transform: translateY(0); }
+  .site-nav a { font-size: 1.15rem; }
+  .site-nav .nav-cta { margin-top: .5rem; }
+  .hero-content h1 { font-size: clamp(3.4rem, 17vw, 5.6rem); }
+  .hero-subtitle { max-width: 340px; }
+  .scroll-cue { right: 7vw; bottom: 1.5rem; }
+  .section { padding: 5rem 7vw; }
+  .section-heading { margin-bottom: 2.5rem; }
+  .section-heading h2 { font-size: clamp(1.9rem, 9vw, 2.7rem); }
+  .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .photo-collage { min-height: 310px; }
+  .collage-photo { height: 185px; }
+  .photo-three { height: 150px; }
+  .benefits-section { padding: 4rem 7vw; }
+  .benefits-grid { grid-template-columns: 1fr 1fr; gap: .8rem; }
+  .benefit-card { min-height: 220px; padding: 1.2rem; }
+  .benefit-card h3 { font-size: .98rem; }
+  .benefit-card p { font-size: .82rem; }
+  .tour-grid { grid-template-columns: 1fr; gap: 1.3rem; max-width: 430px; margin: auto; }
+  .tour-image { min-height: 220px; }
+  .tour-footer { align-items: center; flex-direction: row; }
+  .stories-section { padding: 5rem 7vw; }
+  .story-card { grid-template-columns: 1fr; gap: 1.2rem; padding: 1.3rem; }
+  .story-card img { width: 112px; height: 112px; }
+  .story-card h3 { font-size: 1.1rem; }
+  .booking-section { padding: 4rem 5vw; }
+  .booking-panel { grid-template-columns: 1fr; }
+  .booking-copy { min-height: 280px; padding: 2.2rem; }
+  .booking-form { padding: 2rem 1.4rem; }
+  .site-footer { padding: 2.5rem 7vw 1.2rem; }
+  .footer-top, .footer-bottom { align-items: flex-start; flex-direction: column; gap: 1rem; }
+  .footer-top p { margin: 0; }
+  .footer-bottom nav { gap: .9rem; }
+}
+@media (max-width: 380px) {
+  .benefits-grid { grid-template-columns: 1fr; }
+  .benefit-card { min-height: auto; }
+  .tour-footer { align-items: flex-start; flex-direction: column; }
+  .booking-form fieldset { flex-direction: column; gap: .7rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .video-layer video { display: none; }
 }
