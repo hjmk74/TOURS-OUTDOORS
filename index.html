@@ -1,336 +1,159 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Discover unforgettable outdoor adventures, scenic escapes, and guided nature tours with Outdoors." />
+    <meta name="theme-color" content="#173f35" />
+    <title>Outdoors — Find Your Next Adventure</title>
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="preload" as="image" href="hero-small.jpg" />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="media.css" />
-    <link rel="shortcut icon" type="image/png" href="favicon.png" />
-
-    <title>Natours | Exciting tours for adventurous people</title>
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <div class="navagtion">
-      <input type="checkbox" id="nav-tagg" class="checkbox" />
-      <label for="nav-tagg" class="chekLable"
-        ><span class="nav_icone LINE_top">&nbsp;</span
-        ><span class="nav_icone LINE_midlle">&nbsp;</span
-        ><span class="nav_icone LINE_buttom">&nbsp;</span></label
-      >
-      <div class="nav_background"></div>
-      <nav class="navagtion_nav">
-        <ul class="nav_list">
-          <li class="nav_item">
-            <a href="#" class="nav_link"><span>01</span>About Us</a>
-          </li>
-          <li class="nav_item">
-            <a href="#" class="nav_link"><span>02</span>The Benfit</a>
-          </li>
-          <li class="nav_item">
-            <a href="#" class="nav_link"><span>03</span>Tourst</a>
-          </li>
-          <li class="nav_item">
-            <a href="#" class="nav_link"><span>04</span>storys</a>
-          </li>
-          <li class="nav_item">
-            <a href="#" class="nav_link"><span>05</span>Book Now</a>
-          </li>
-        </ul>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="home">
+      <a class="brand" href="#home" aria-label="Outdoors home">
+        <img src="logo-white.png" alt="Outdoors" />
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#benefits">Why outdoors</a>
+        <a href="#tours">Our tours</a>
+        <a href="#stories">Stories</a>
+        <a class="nav-cta" href="#booking">Book a tour</a>
       </nav>
-    </div>
-    <header class="header">
-      <div class="imglogo">
-        <img src="logo-white.png" alt="logo" class="logo" />
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow">Breathe deeper. Go further.</p>
+        <h1>THE GREAT<br /><span>OUTDOORS</span></h1>
+        <p class="hero-subtitle">Find your path. Feel alive. Make every journey count.</p>
+        <a class="button button-light" href="#tours">Explore our tours <span aria-hidden="true">→</span></a>
       </div>
-      <div class="h1logo">
-        <h1>
-          <span class="h1logo-main">OUTDOORS </span>
-          <span class="h1logo-sub">IS WHERE LIFE HAPPENS</span>
-        </h1>
-        <a href="#" class="btn btn-white"> discover our tours </a>
-      </div>
+      <a class="scroll-cue" href="#about"><span></span>Scroll to explore</a>
     </header>
-    <section class="FirstSection">
-      <div class="makeMeCenter">
-        <h1 class="firstHeader">EXCITING TOURS FOR ADVENTUROUS PEOPLE</h1>
-      </div>
-      <div class="row">
-        <div class="col-10f-2">
-          <h3 class="firstp1">
-            YOU'RE GOING TO FALL IN LOVE WITH NATURE
-            <br />
-          </h3>
-          <span class="secoundp1">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam,
-            ipsum<br />
-            sapiente aspernatur libero repellat quis consequatur ducimus quam
-            nisi<br />
-            exercitationem omnis earum qui.
-          </span>
-          <br />
-          <br />
 
-          <h3 class="firstp1">
-            LIVE ADVENTURES LIKE YOU NEVER HAVE BEFORE
-            <br />
-          </h3>
-          <span class="secoundp1">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores
-            nulla <br />deserunt voluptatum nam. </span
-          ><br />
-          <br />
-          <a href="#1" class="learnMore">Learn more &rarr;</a>
+    <main id="main">
+      <section class="section about-section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">A world beyond the ordinary</p>
+          <h2>ADVENTURE IS <span>OUT THERE</span></h2>
+          <p class="section-intro">Step away from the everyday and reconnect with the places that make you feel most alive.</p>
         </div>
-        <div class="col-10f-2">
-          <img src="nat-1.jpg" class="natstyle p1" />
-          <img src="nat-2.jpg" class="natstyle p2" />
-          <img src="nat-3.jpg" class="natstyle p3" />
-        </div>
-      </div>
-    </section>
-    <section class="SecoundSection">
-      <div class="row4">
-        <div class="hSecound">
-          <img src="logo-color.png" class="phLogo" />
-          <h4 class="hsecoudSection">EXPLORE THE WORLD</h4>
-          <p class="pSecoundSection">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam,
-            ipsum sapiente aspernatur.
-          </p>
-        </div>
-        <div class="hSecound">
-          <img src="logo-color.png" class="phLogo" />
-          <h4 class="hsecoudSection">MEET NATURE</h4>
-          <p class="pSecoundSection">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam,
-            ipsum sapiente aspernatur.
-          </p>
-        </div>
-        <div class="hSecound">
-          <img src="logo-color.png" class="phLogo" />
-          <h4 class="hsecoudSection">FIND YOUR WAY</h4>
-          <p class="pSecoundSection">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam,
-            ipsum sapiente aspernatur.
-          </p>
-        </div>
-        <div class="hSecound">
-          <img src="logo-color.png" class="phLogo" />
-          <h4 class="hsecoudSection">LIVE A HEALTHIER LIFE</h4>
-          <p class="pSecoundSection">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam,
-            ipsum sapiente aspernatur.
-          </p>
-        </div>
-      </div>
-    </section>
-    <section class="thiedSection">
-      <div class="makeMeCenter">
-        <h1 class="firstHeader">MOST POPULAR TOURS</h1>
-      </div>
-      <div class="row3">
-        <div class="card">
-          <div class="picture picture1"></div>
-          <span class="picText text1">THE SEA EXPLORE</span>
-          <li>
-            <ul>
-              3 day tours
-            </ul>
-            <ul>
-              Up to 30 people
-            </ul>
-            <ul>
-              2 tour guides
-            </ul>
-            <ul>
-              sleep in cozy hotel
-            </ul>
-            <ul>
-              Difficulty : easy
-            </ul>
-          </li>
-          <div class="cardcut cardcutOrange">
-            <p>only 800$</p>
-            <a href="#" class="btn btn-green"> BOOK NOW </a>
+        <div class="about-grid">
+          <div class="about-copy">
+            <article class="copy-block">
+              <h3>Fall in love with nature</h3>
+              <p>Follow winding trails, breathe in fresh mountain air, and discover landscapes that stay with you long after the journey ends.</p>
+            </article>
+            <article class="copy-block">
+              <h3>Make room for the unexpected</h3>
+              <p>From quiet forest paths to unforgettable summit views, every trip brings a new story worth sharing.</p>
+            </article>
+            <a class="text-link" href="#benefits">Discover what makes us different <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="photo-collage" aria-label="A collection of outdoor adventure photographs">
+            <img class="collage-photo photo-one" src="nat-1.jpg" alt="A scenic mountain landscape" loading="lazy" />
+            <img class="collage-photo photo-two" src="nat-2.jpg" alt="A peaceful natural landscape" loading="lazy" />
+            <img class="collage-photo photo-three" src="nat-3.jpg" alt="An outdoor adventure destination" loading="lazy" />
           </div>
         </div>
+      </section>
 
-        <div class="card">
-          <div class="picture picture2"></div>
-          <span class="picText text2">THE FOREST HIKER</span>
-          <li>
-            <ul>
-              3 day tours
-            </ul>
-            <ul>
-              Up to 30 people
-            </ul>
-            <ul>
-              2 tour guides
-            </ul>
-            <ul>
-              sleep in cozy hotel
-            </ul>
-            <ul>
-              Difficulty : easy
-            </ul>
-          </li>
-          <div class="cardcut cardcutBlue">
-            <p>only 800$</p>
-            <a href="#" class="btn btn-green"> BOOK NOW </a>
-          </div>
+      <section class="benefits-section" id="benefits">
+        <div class="benefits-grid">
+          <article class="benefit-card"><span class="benefit-icon" aria-hidden="true">✦</span><h3>Explore the world</h3><p>Find remarkable places and experience the beauty of the outdoors.</p></article>
+          <article class="benefit-card"><span class="benefit-icon" aria-hidden="true">⌁</span><h3>Meet nature</h3><p>Slow down, take a breath, and enjoy the details along the way.</p></article>
+          <article class="benefit-card"><span class="benefit-icon" aria-hidden="true">◎</span><h3>Find your way</h3><p>Enjoy thoughtfully planned routes with experienced guides.</p></article>
+          <article class="benefit-card"><span class="benefit-icon" aria-hidden="true">♡</span><h3>Feel better outside</h3><p>Make time for movement, fresh air, and meaningful moments.</p></article>
         </div>
+      </section>
 
-        <div class="card">
-          <div class="picture picture3"></div>
-          <span class="picText text3">THE SNOW ADVENTURES</span>
-          <li>
-            <ul>
-              3 day tours
-            </ul>
-            <ul>
-              Up to 30 people
-            </ul>
-            <ul>
-              2 tour guides
-            </ul>
-            <ul>
-              sleep in cozy hotel
-            </ul>
-            <ul>
-              Difficulty : easy
-            </ul>
-          </li>
-          <div class="cardcut cardcutGreen">
-            <p>only 800$</p>
-            <a href="#" class="btn btn-green"> BOOK NOW </a>
-          </div>
+      <section class="section tours-section" id="tours">
+        <div class="section-heading">
+          <p class="eyebrow">Choose your next escape</p>
+          <h2>FIND YOUR <span>ADVENTURE</span></h2>
+          <p class="section-intro">A few of our favourite ways to get out there. Which one feels like you?</p>
         </div>
-      </div>
-    </section>
-    <section class="FourthSection">
-      <div class="bgVideo">
-        <video class="bgVideo1" autoplay muted loop>
-          <source type="video/mp4" src="video.mp4" />
-        </video>
-      </div>
-      <div class="makeMeCenter">
-        <h1 class="firstHeader" style="padding-top: 8rem; padding-bottom: 5rem">
-          WE MAKE PEOPLE GENUINELY HAPPY
-        </h1>
-      </div>
-      <div class="story">
-        <figure class="cricleFig">
-          <img src="nat-8.jpg" class="imgStory" />
-          <figcaption class="textFig">MARRY SMATH</figcaption>
-        </figure>
-        <div class="storyText">
-          <h3>I HAD THE BEST WEEK EVER WITH MY FAMILY</h3>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam,
-            ipsum sapiente aspernatur libero repellat quis consequatur ducimus
-            quam nisi exercitationem omnis earum qui. Aperiam, ipsum sapiente
-            aspernatur libero repellat quis consequatur ducimus quam nisi
-            exercitationem omnis earum qui.
-          </p>
-        </div>
-      </div>
-      <br /><br /><br />
-      <br /><br /><br />
-      <div class="story">
-        <figure class="cricleFig">
-          <img src="nat-9.jpg" class="imgStory" />
-          <figcaption class="textFig">JACK WOLCON</figcaption>
-        </figure>
-        <div class="storyText">
-          <h3>I HAD THE BEST WEEK EVER WITH MY FAMILY</h3>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam,
-            ipsum sapiente aspernatur libero repellat quis consequatur ducimus
-            quam nisi exercitationem omnis earum qui. Aperiam, ipsum sapiente
-            aspernatur libero repellat quis consequatur ducimus quam nisi
-            exercitationem omnis earum qui.
-          </p>
-        </div>
-      </div>
-      <a href="#1" class="readAllStorys">Read all storys &rarr;</a>
-    </section>
-    <section class="FifthSection">
-      <div class="book">
-        <h1 class="firstHeader">START BOOKING NOW</h1>
-        <form action="#" class="form">
-          <div class="Input">
-            <input
-              type="text"
-              placeholder="Full name"
-              required
-              id="name"
-              class="inputGroup"
-            />
-            <label for="name" class="lableGroup">Full name</label>
-          </div>
-          <div class="Input">
-            <input
-              type="email"
-              placeholder="Email address"
-              required
-              id="email"
-              class="inputGroup"
-            />
-            <label for="email" class="lableGroup">Email address</label>
-          </div>
-          <div>
-            <div class="radiobtn">
-              <input type="radio" id="Small" name="size" class="radioInput" />
-              <label for="Small" class="radioLab"
-                ><span class="radioSpan"></span> Small tour group</label
-              >
+        <div class="tour-grid">
+          <article class="tour-card">
+            <div class="tour-image tour-image-sea"><span class="tour-tag">Coastal escape</span></div>
+            <div class="tour-content"><p class="tour-category">WATER · RELAXED</p><h3>The Sea Explorer</h3><p class="tour-description">Discover beautiful coastlines and hidden seaside views.</p>
+              <ul class="tour-facts"><li>3 days</li><li>Up to 12 guests</li><li>Easy pace</li></ul>
+              <div class="tour-footer"><p class="tour-price">From <strong>$800</strong></p><a class="text-link" href="#booking" data-tour="The Sea Explorer">Book this tour <span aria-hidden="true">→</span></a></div>
             </div>
-            <div class="radiobtn">
-              <input type="radio" id="Large" name="size" class="radioInput" />
-              <label for="Large" class="radioLab"
-                ><span class="radioSpan"></span> Large tour group</label
-              >
+          </article>
+          <article class="tour-card">
+            <div class="tour-image tour-image-forest"><span class="tour-tag">Into the wild</span></div>
+            <div class="tour-content"><p class="tour-category">FOREST · ACTIVE</p><h3>The Forest Hiker</h3><p class="tour-description">Wander through peaceful woodland and scenic trails.</p>
+              <ul class="tour-facts"><li>3 days</li><li>Up to 12 guests</li><li>Moderate</li></ul>
+              <div class="tour-footer"><p class="tour-price">From <strong>$950</strong></p><a class="text-link" href="#booking" data-tour="The Forest Hiker">Book this tour <span aria-hidden="true">→</span></a></div>
             </div>
-          </div>
-          <div class="formBTN">
-            <button class="btn btn-Green">NEXT STEP &rarr;</button>
-          </div>
-        </form>
-      </div>
-    </section>
-    <footer class="footer">
-      <div class="footerLogo">
-        <img src="logo-green-1x.png" alt="logo photo" class="imgfooterLogo" />
-      </div>
-      <div class="row2">
-        <div class="navfooter">
-          <ul class="footerItem">
-            <li class="FooterList">
-              <a href="#2" class="footerLink">COMPANY</a>
-            </li>
-            <li class="FooterList">
-              <a href="#2" class="footerLink"> CONTACT US</a>
-            </li>
-            <li class="FooterList">
-              <a href="#2" class="footerLink">CARRERS</a>
-            </li>
-            <li class="FooterList">
-              <a href="#2" class="footerLink">PRIVACY POLICE</a>
-            </li>
-            <li class="FooterList">
-              <a href="#2" class="footerLink">TERMS</a>
-            </li>
-          </ul>
+          </article>
+          <article class="tour-card">
+            <div class="tour-image tour-image-snow"><span class="tour-tag">Winter wonder</span></div>
+            <div class="tour-content"><p class="tour-category">MOUNTAINS · CHALLENGING</p><h3>The Snow Adventure</h3><p class="tour-description">Find a new perspective among dramatic mountain peaks.</p>
+              <ul class="tour-facts"><li>4 days</li><li>Up to 10 guests</li><li>Challenging</li></ul>
+              <div class="tour-footer"><p class="tour-price">From <strong>$1,200</strong></p><a class="text-link" href="#booking" data-tour="The Snow Adventure">Book this tour <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
         </div>
-        <div class="infFooter">
-          <p>
-            Join us for online gatherings, singing, studying the Word and family
-            community together. Be part of a community of people around the
-            world experiencing the Father's love. Join us today. Learn more.
-            Neighborhoods: Join today, Learn more, Connect.
-          </p>
+        <p class="tour-note">Tour details and prices are sample portfolio content.</p>
+      </section>
+
+      <section class="stories-section" id="stories">
+        <div class="video-layer" aria-hidden="true">
+          <video autoplay muted loop playsinline poster="nat-4.jpg">
+            <source src="video.webm" type="video/webm" />
+            <source src="video.mp4" type="video/mp4" />
+          </video>
         </div>
-      </div>
+        <div class="section-heading light-heading">
+          <p class="eyebrow">Stories from the trail</p>
+          <h2>MADE OF <span>MOMENTS</span></h2>
+          <p class="section-intro">The best souvenirs are the memories we make along the way.</p>
+        </div>
+        <div class="story-list">
+          <article class="story-card">
+            <img src="nat-8.jpg" alt="A traveller enjoying a nature trip" loading="lazy" />
+            <div><p class="story-label">A WEEK TO REMEMBER</p><h3>“I came home with a whole new perspective.”</h3><p>Every day brought something unexpected. The views, the people, and the little moments made this journey unforgettable.</p><span class="story-author">Maya · Forest Hiker</span></div>
+          </article>
+          <article class="story-card">
+            <img src="nat-9.jpg" alt="A traveller on an outdoor adventure" loading="lazy" />
+            <div><p class="story-label">THE JOY OF DISCOVERY</p><h3>“The kind of adventure you keep talking about.”</h3><p>It was the perfect chance to unplug, explore somewhere new, and enjoy being outdoors with a wonderful group.</p><span class="story-author">Jack · Sea Explorer</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="booking-section" id="booking">
+        <div class="booking-panel">
+          <div class="booking-copy"><p class="eyebrow">Your next chapter starts here</p><h2>LET'S PLAN<br /><span>SOMETHING GREAT</span></h2><p>Tell us a little about yourself and the adventure you have in mind.</p><div class="booking-decoration" aria-hidden="true">OUT<br />THERE.</div></div>
+          <form class="booking-form" id="booking-form">
+            <div class="form-heading"><h3>Start your journey</h3><p>All fields marked with * are required.</p></div>
+            <label for="full-name">Full name *</label>
+            <input id="full-name" name="name" type="text" autocomplete="name" placeholder="Your name" required minlength="2" />
+            <label for="email">Email address *</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+            <label for="tour">Choose your adventure *</label>
+            <select id="tour" name="tour" required>
+              <option value="">Select a tour</option><option>The Sea Explorer</option><option>The Forest Hiker</option><option>The Snow Adventure</option>
+            </select>
+            <fieldset><legend>Group size *</legend><label class="radio-option"><input type="radio" name="group-size" value="Small group" required /><span>Small group</span></label><label class="radio-option"><input type="radio" name="group-size" value="Large group" /><span>Large group</span></label></fieldset>
+            <button class="button button-green" type="submit">Send enquiry <span aria-hidden="true">→</span></button>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+            <p class="form-note">Demo form only — no information is sent or stored.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top"><a href="#home" class="footer-brand"><img src="logo-green-1x.png" alt="Outdoors" loading="lazy" /></a><p>Find your path. Feel alive. Make every journey count.</p></div>
+      <div class="footer-bottom"><nav aria-label="Footer navigation"><a href="#about">About</a><a href="#tours">Tours</a><a href="#stories">Stories</a><a href="#booking">Contact</a></nav><p>© <span id="year"></span> Outdoors. Built for the love of adventure.</p></div>
     </footer>
   </body>
 </html>
